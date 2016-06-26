@@ -15,3 +15,5 @@ XStreamMarshallerの動作検証用プロジェクトです。<br/>
 ->`XStreamMarshaller#streamDriver`を差し替えることで、任意のWriter部品に差し替えられそう
 * タグに属性を付与する(`<id attribute="abc">`のような感じ)
 * タグのヘッダにXMLの定義情報を追加する(`<?xml version="1.0"?>`のような感じ)
+* アノテーションからタグ名を設定できるようにする
+->原則、Dtoのフィールド名がそのままXMLのタグ名になっているが、このままだとJava上コンパイルエラーになる文字列が設定できない
