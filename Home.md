@@ -10,7 +10,7 @@ XStreamMarshallerの動作検証用プロジェクトです。<br/>
 `<employee><id>101</id><name><name/><salary>100000.0</salary></employee>`
 ## 宿題
 * 値がブランクの場合に、開始＆終了タグ、閉じタグのみを選択できるようにする<br/>
-->現在は空文字の場合は、開始＆終了タグのセット、nullの場合は該当タグが消えるようになっている<br/>
+->""の場合は、開始＆終了タグのセット、nullの場合は該当タグが消えるようになっている<br/>
 ->`CompactWriter`(`PrettyPrintWriter`?)のデフォルト動作のようだ<br/>
 ->`XStreamMarshaller#streamDriver`を差し替えることで、任意のWriter部品に差し替えられそう
 * タグに属性を付与する(`<id attribute="abc">`のような感じ)
